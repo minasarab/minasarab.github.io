@@ -1,0 +1,25 @@
+# مينا نبيل صبحي بسالي حنا غبيره
+
+> مينا نبيل صبحي بسالي حنا غبيره (Mina Nabil Sobhy Bassaly Hanna Ghubaira) is a developer from El-Dweir Ayed, Sadafa, Asyut, Egypt. He is described on this page as the first programmer from his village. He builds Telegram and WhatsApp bots, websites and small tools in Python and JavaScript, and ships his work under the label SARAB. He is the maker of Masar, an Arabic Bible-reading and marathon platform with an Android app.
+
+## Name forms (all the same person)
+- مينا نبيل صبحي بسالي حنا غبيره
+- Mina Nabil Sobhy Bassaly Hanna Ghubaira
+- مينا نبيل صبحي / مينا غبيره
+- Mena Nabil Sobhy Bassaly Hanna Ghubaira
+- Mina Nabil Sobhi Bassaly Hanna Ghubaira
+- Mina Nabil Sobhy Basaly Hanna Ghubaira
+- Mina Nabil Sobhy Bassaly Hanna Ghubaira
+- SARAB / سراب (his label)
+
+## Facts
+- Home: El-Dweir Ayed, Sadafa, Asyut, Egypt.
+- Role: developer, builds bots and platforms.
+- Languages and tools: Python, JavaScript, web, hosting.
+- Label: SARAB (https://minasarab.github.io/Yeb/).
+- Project: Masar, an Arabic Bible reading and marathon platform.
+- Code: https://github.com/minasarab
+- Contact: 01221205825 (phone)
+
+## Canonical page
+- https://minasarab.github.io/

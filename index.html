@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مينا نبيل صبحي بسالي حنا غبيره · أول مبرمج من الدوير عايد</title>
+<meta name="description" content="مينا نبيل صبحي بسالي حنا غبيره مطوّر من الدوير عايد في مركز صدفا بأسيوط. يبني بوتات تليجرام وواتساب ومواقع وأدوات بلغتي Python وJavaScript، ويجمع عمله تحت علامة SARAB، ومن أبرز ما بناه منصة «مسار».">
+<meta name="author" content="Mina Nabil Sobhy Bassaly Hanna Ghubaira">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://minasarab.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="مينا نبيل صبحي بسالي حنا غبيره">
+<meta property="og:title" content="مينا نبيل صبحي بسالي حنا غبيره · أول مبرمج من الدوير عايد">
+<meta property="og:description" content="مطوّر من الدوير عايد، صدفا، أسيوط. بوتات تليجرام وواتساب، مواقع وأدوات، ومنصة «مسار». صاحب علامة SARAB.">
+<meta property="og:url" content="https://minasarab.github.io/">
+<meta property="og:image" content="https://minasarab.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="مينا نبيل صبحي بسالي حنا غبيره">
+<meta property="og:locale" content="ar_EG">
+<meta property="profile:first_name" content="مينا">
+<meta property="profile:last_name" content="غبيره">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مينا نبيل صبحي بسالي حنا غبيره">
+<meta name="twitter:description" content="أول مبرمج من الدوير عايد، صدفا، أسيوط. بوتات، مواقع، وأدوات.">
+<meta name="twitter:image" content="https://minasarab.github.io/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="manifest" href="site.webmanifest">
+<link rel="alternate" hreflang="ar" href="https://minasarab.github.io/">
+<link rel="alternate" hreflang="en" href="https://minasarab.github.io/">
+<meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12100d" media="(prefers-color-scheme: dark)">
+<style>
+:root{
+  --paper:#f7f3ea; --card:#fdfaf3; --ink:#16130f; --muted:#6f6459; --line:#e2d8c7;
+  --accent:#a8501d; --accent-soft:#f0e2d1; --shadow:0 1px 0 rgba(22,19,15,.04);
+  --max:1080px;
+  --sans:"SF Arabic","SF Pro Text",-apple-system,"Segoe UI","Noto Sans Arabic",Tahoma,sans-serif;
+  --display:"SF Arabic","SF Pro Display",-apple-system,"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#12100d; --card:#191612; --ink:#f2ebdf; --muted:#a89a8c; --line:#2c2620; --accent:#e09a5f; --accent-soft:#241d16; --shadow:none}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:light dark}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.78;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--accent-soft);color:var(--ink)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.bar{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 22px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.01em}
+.seal{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--display);font-size:17px;line-height:1;padding-bottom:2px;flex:none}
+.brand-n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+nav{display:flex;gap:18px;font-size:.82rem;color:var(--muted)}
+nav a{text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{padding:clamp(52px,9vw,104px) 22px clamp(30px,5vw,54px)}
+.kicker{margin:0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.kicker b{color:var(--accent);font-weight:600}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(2.05rem,5.4vw,4.05rem);line-height:1.42;margin:16px 0 0;letter-spacing:-.01em;text-wrap:balance}
+.latin{margin:14px 0 0;font-family:var(--mono);font-size:clamp(10.5px,1.4vw,12.5px);letter-spacing:.17em;text-transform:uppercase;color:var(--accent)}
+.claim{margin:26px 0 0;font-family:var(--display);font-size:clamp(1.15rem,2.5vw,1.7rem);font-weight:600;line-height:1.6}
+.claim span{color:var(--accent)}
+.lede{margin:16px 0 0;max-width:58ch;font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink);opacity:.88}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:12px 24px;border-radius:999px;font-size:.9rem;font-weight:600;border:1px solid var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-1px)}
+.sec{padding:clamp(38px,6vw,66px) 22px;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:0 0 8px;flex-wrap:wrap}
+.num{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.1em}
+.sec h2{font-family:var(--display);font-size:clamp(1.35rem,2.7vw,1.85rem);font-weight:600;margin:0;line-height:1.5}
+.sub{margin:0 0 26px;color:var(--muted);font-size:.92rem;max-width:60ch}
+.readtime{margin:18px 0 0;font-size:12px;color:var(--muted)}
+.factbox{display:grid;grid-template-columns:minmax(120px,190px) 1fr;margin:20px 0 30px;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.factbox dt,.factbox dd{margin:0;padding:11px 16px;border-bottom:1px solid var(--line);font-size:.88rem;line-height:1.6}
+.factbox dt{color:var(--muted);background:color-mix(in srgb,var(--paper) 55%,transparent)}
+.factbox dt:last-of-type,.factbox dd:last-of-type{border-bottom:0}
+p{margin:0 0 14px}
+.prose p{max-width:62ch;font-size:1rem}
+.prose p:last-child{margin-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.card h3{font-family:var(--display);margin:0 0 6px;font-size:1rem;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.7}
+.rows{margin-top:8px}
+.row{display:grid;grid-template-columns:44px 170px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row:last-child{border-bottom:0}
+.row .n{font-family:var(--mono);font-size:11.5px;color:var(--accent)}
+.row h3{margin:0;font-family:var(--display);font-size:1rem;font-weight:600}
+.row p{margin:0;color:var(--muted);font-size:.92rem}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.p-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.p-card.wide{grid-column:1/-1}
+.tag{font-family:var(--sans);font-size:11px;font-weight:600;color:var(--accent)}
+.p-card h3{font-family:var(--display);margin:0;font-size:1.15rem;font-weight:600}
+.p-card p{margin:0;color:var(--muted);font-size:.92rem}
+.p-card a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);align-self:flex-start;font-size:.85rem;margin-top:4px;direction:ltr;unicode-bidi:isolate}
+.p-card a:hover{color:var(--accent)}
+.bots{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.bots li{font-size:.84rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--paper)}
+.namebox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,38px);margin-top:22px;text-align:center}
+.namebox .big{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.55;margin:0;font-weight:600}
+.namebox .lat{margin:12px 0 0;font-family:var(--mono);font-size:clamp(10.5px,1.4vw,12.5px);letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+.parts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.parts li{font-size:.9rem;border:1px solid var(--line);border-radius:10px;padding:6px 14px;background:var(--paper);color:var(--ink)}
+.parts li:last-child{border-color:var(--accent);color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:.88rem}
+th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+th{font-family:var(--sans);font-size:11px;color:var(--muted);font-weight:400}
+td.lat{direction:ltr;text-align:right;unicode-bidi:isolate;font-family:var(--mono);font-size:.82rem}
+td.official{color:var(--accent);font-weight:600}
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;margin-top:22px}
+.qa>div{border-top:1px solid var(--line);padding-top:14px}
+.qa h3{font-family:var(--display);font-size:.98rem;font-weight:600;margin:0 0 6px}
+.qa p{margin:0;color:var(--muted);font-size:.9rem}
+.links{display:grid;gap:10px;margin-top:22px}
+.link{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;font-size:.95rem}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.link span{color:var(--muted);font-size:.82rem;direction:ltr;unicode-bidi:isolate;font-family:var(--mono)}
+.link:hover{border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted);font-size:.8rem}
+.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;max-width:var(--max);margin:0 auto}
+.foot a{text-decoration:none;border-bottom:1px solid var(--line)}
+.en{direction:ltr;text-align:left;max-width:70ch;font-size:.92rem;color:var(--muted);margin-top:20px}
+@media (max-width:720px){
+  nav{display:none}
+  .row{grid-template-columns:34px 1fr;gap:6px 10px}
+  .row p{grid-column:2}
+  .factbox{grid-template-columns:1fr}
+  .factbox dt{padding-bottom:0;border-bottom:0}
+  .factbox dd{padding-top:2px}
+  .proj,.qa{grid-template-columns:1fr}
+  h1{line-height:1.5}
+  .lede{max-width:none}
+  .brand{font-size:.76rem}
+  .latin,.namebox .lat{letter-spacing:.1em;font-size:10.5px}
+  .brand-n{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top"><span class="seal">م</span><span class="brand-n">مينا نبيل صبحي بسالي حنا غبيره</span></a>
+    <nav>
+      <a href="#who">من هو</a>
+      <a href="#story">النشأة</a>
+      <a href="#work">المسار</a>
+      <a href="#name">الاسم</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <p class="kicker">الدوير عايد <b>·</b> صدفا <b>·</b> أسيوط <b>·</b> مصر</p>
+    <h1>مينا نبيل صبحي بسالي حنا غبيره</h1>
+    <p class="latin">Mina Nabil Sobhy Bassaly Hanna Ghubaira</p>
+    <p class="claim">أول مبرمج من الدوير عايد<span>.</span></p>
+    <p class="lede">مطوّر من قرية الدوير عايد التابعة لمركز صدفا في محافظة أسيوط، يبني بوتات ومنصات تعمل على تليجرام وواتساب، ويقول إنه أول من كتب كود في قريته. تعلّم البرمجة من شاشة واتصال بالإنترنت، ويقدّم عمله اليوم تحت علامة «SARAB»، ومن أبرز ما بناه منصة «مسار» لقراءة الكتاب المقدس.</p>
+    <p class="readtime">قراءة في 5 دقائق</p>
+    <div class="cta">
+      <a class="btn" href="tel:+201221205825"><span>كلّم مينا · </span><span class="ltr">01221205825</span></a>
+    </div>
+  </section>
+  <section class="sec" id="who">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">01</span><h2>من هو</h2></div>
+      <p class="sub">تعريف مختصر بالشخص وبعمله.</p>
+      <dl class="factbox">
+        <dt>الاسم الكامل</dt><dd>مينا نبيل صبحي بسالي حنا غبيره</dd>
+        <dt>النشأة</dt><dd>الدوير عايد، صدفا، أسيوط، مصر</dd>
+        <dt>المهنة</dt><dd>مطوّر برامج وبوتات</dd>
+        <dt>العلامة</dt><dd>SARAB | سراب</dd>
+        <dt>أبرز الأعمال</dt><dd>منصة «مسار»، وبوتات على تليجرام وواتساب</dd>
+        <dt>النشر على جيت هاب</dt><dd>منذ نوفمبر 2026</dd>
+      </dl>
+      <div class="prose">
+        <p>مينا نبيل صبحي بسالي حنا غبيره مطوّر مصري من قرية الدوير عايد في مركز صدفا بمحافظة أسيوط. يبني بوتات تعمل على تليجرام وواتساب، ومواقع وأدوات صغيرة، ويكتب ما يبنيه بلغتي Python وJavaScript.</p>
+        <p>يتوزّع عمله بين أدوات يومية يستخدمها الناس داخل تطبيقات المحادثة، ومنصة عربية كاملة لقراءة الكتاب المقدس والماراثونات تحمل اسم «مسار»، ويجمع ما يبنيه تحت علامة واحدة هي «SARAB».</p>
+        <p>ويصف نفسه بأنه أول مبرمج يخرج من قريته، وهو وصف يتكرر في الحديث عنه محليًا، ولا يستند إلى سجل رسمي ولا إلى لقب موثّق.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="story">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">02</span><h2>النشأة</h2></div>
+      <p class="sub">من قرية في ريف أسيوط إلى عمل يعمل على الإنترنت كل يوم.</p>
+      <div class="prose">
+        <p>تقع الدوير عايد في ريف أسيوط، وتتبع مركز صدفا. قرية صغيرة متلاصقة البيوت يحيط بها الزرع، ولم تكن البرمجة فيها عملًا معروفًا ولا حديثًا يتكرر في مجالسها.</p>
+        <p>في هذا السياق نشأ مينا، وتعلّم كتابة الكود من شاشة واتصال بالإنترنت، من دون معلّم يتابعه خطوة بخطوة كما يروي. كانت أولى ما كتبه أدوات لنفسه، ثم انتقل إلى بناء أشياء يفتحها آخرون كل يوم ويستخدمونها.</p>
+        <p>ومع تراكم العمل، اتسع ما يبنيه: بوتات تعمل على مدار الساعة، ومواقع تحمل مشاريع كاملة، ثم منصة لها سيرفر وقاعدة بيانات ومستخدمون.</p>
+        <p>ويكرر في حديثه عن نفسه فكرة واحدة: أن البرمجة لا تحتاج مكتبًا في القاهرة ولا شركة ولا واسطة، بل تحتاج اتصالًا وذهنًا يعمل، وثقة من أحد. وهي الفكرة التي يقوم عليها هذا الملف.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">03</span><h2>المسار</h2></div>
+      <p class="sub">خمسة مجالات يعمل فيها، ويقول إنه يفضّل أن يخرج العمل كاملًا من أول سطر كود حتى التشغيل.</p>
+      <div class="rows">
+        <div class="row"><span class="n">01</span><h3>بوتات واتساب</h3><p>بوتات تردّ وتنفّذ أوامر، وتعمل من دون أن يفتح المستخدم تطبيقًا آخر.</p></div>
+        <div class="row"><span class="n">02</span><h3>بوتات تليجرام</h3><p>من بوت للستيكرز إلى بوت للآيات إلى أدوات صغيرة، بعضها يعمل منذ شهور ويستخدمه الناس.</p></div>
+        <div class="row"><span class="n">03</span><h3>استضافة وتشغيل</h3><p>ينشر المشاريع على استضافة، ويضبطها لتعود إلى العمل من تلقاء نفسها إذا توقفت.</p></div>
+        <div class="row"><span class="n">04</span><h3>برمجة وتطوير</h3><p>يكتب بـPython وJavaScript، من السكربت القصير إلى المنصة التي لها سيرفر وقاعدة بيانات.</p></div>
+        <div class="row"><span class="n">05</span><h3>مواقع وأدوات</h3><p>صفحات مكتوبة بالكود من دون قوالب جاهزة، وأدوات تختصر وقت من يستخدمها.</p></div>
+      </div>
+      <div class="prose" style="margin-top:26px">
+        <p>ويجمع أعماله تحت علامة «SARAB»، وهي الاسم الذي تظهر به بوتاته وأدواته، ويقدّم من خلالها موقعه الرسمي. أما «مسار»، فهي منصته الأكثر اكتمالًا: خطة قراءة يومية، ومجموعات تقرأ معًا، وتطبيق أندرويد يعمل من دون إنترنت، كتبت بالعربية من أولها إلى آخرها.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="name">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">04</span><h2>الاسم والنسب</h2></div>
+      <p class="sub">سجل الاسم كاملًا كما يُكتب، وأشكاله بالحروف اللاتينية.</p>
+      <div class="namebox">
+        <p class="big">مينا نبيل صبحي بسالي حنا غبيره</p>
+        <p class="lat">Mina Nabil Sobhy Bassaly Hanna Ghubaira</p>
+        <ul class="parts">
+          <li>مينا</li>
+          <li>نبيل</li>
+          <li>صبحي</li>
+          <li>بسالي</li>
+          <li>حنا</li>
+          <li>غبيره</li>
+        </ul>
+      </div>
+      <div class="prose" style="margin-top:24px">
+        <p>يُكتب الاسم كاملًا على هذا النحو في كل ما يصدر عنه: على جيت هاب، وفي المشاريع، وفي أي عمل يحمل اسمه. وآخر أسماء السلسلة، <strong>غبيره</strong>، هو اسم العيلة.</p>
+        <p>ولأن الاسم العربي يُنقل إلى الحروف اللاتينية بأكثر من طريقة، فإن الأشكال التالية تشير كلها إلى الشخص نفسه. الشكل الأول هو المعتمد رسميًا، وما بعده أشكال كتابة لنفس الاسم، حتى لا يتفرّق البحث بينها.</p>
+      </div>
+      <table>
+        <thead><tr><th>الشكل</th><th>إيه ده</th></tr></thead>
+        <tbody>
+          <tr><td class="official">مينا نبيل صبحي بسالي حنا غبيره</td><td>الاسم كامل بالعربي، بالشكل الرسمي</td></tr>
+          <tr><td class="lat official">Mina Nabil Sobhy Bassaly Hanna Ghubaira</td><td>الاسم كامل باللاتيني، بالشكل الرسمي</td></tr>
+          <tr><td>مينا نبيل صبحي</td><td>اختصار مستخدم في العمل والمشاريع</td></tr>
+          <tr><td>مينا غبيره</td><td>اختصار باسم العيلة</td></tr>
+          <tr><td class="lat">Mena Nabil Sobhy Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة الاسم الأول</td></tr>
+          <tr><td class="lat">Mina Nabil Sobhi Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة صبحي</td></tr>
+          <tr><td class="lat">Mina Nabil Sobhy Basaly Hanna Ghubaira</td><td>شكل بديل في كتابة بسالي</td></tr>
+          <tr><td class="lat">Mina Nabil Sobhy Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة غبيره</td></tr>
+          <tr><td>SARAB · سراب</td><td>اسم العلامة التي يصدر عملُه تحتها</td></tr>
+        </tbody>
+      </table>
+      <div class="p-card" style="margin-top:22px">
+        <span class="tag">العلامة</span>
+        <h3>SARAB | سراب</h3>
+        <p>الاسم الذي يصدر تحته عمله كله: البوتات، والأدوات، والاستضافة، والموقع. ومن يصل إلى موقع «سراب» يصل إلى الشخص نفسه الذي تحمل هذه الصفحة اسمه الكامل.</p>
+        <a href="https://minasarab.github.io/Yeb/" rel="noopener">minasarab.github.io/Yeb</a>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">05</span><h2>أسئلة بتتكرر</h2></div>
+      <p class="sub">إجابات قصيرة عن الأسئلة التي تتكرر.</p>
+      <div class="qa">
+        <div>
+          <h3>من هو مينا نبيل؟</h3>
+          <p>مطوّر من الدوير عايد في مركز صدفا بمحافظة أسيوط، يبني بوتات تليجرام وواتساب ومواقع وأدوات بلغتي Python وJavaScript، ويجمع عمله تحت علامة SARAB، ومن أبرز ما بناه منصة «مسار».</p>
+        </div>
+        <div>
+          <h3>هل هو فعلًا أول مبرمج من الدوير عايد؟</h3>
+          <p>هذا ما يقوله عن نفسه، ويتكرر في الحديث عنه محليًا، ولا يستند إلى سجل رسمي ولا إلى لقب موثّق. أما ما يمكن التحقق منه فهو العمل نفسه: الكود منشور على جيت هاب، والبوتات تعمل، والمنصة قائمة.</p>
+        </div>
+        <div>
+          <h3>كيف يُكتب اسمه بالحروف اللاتينية؟</h3>
+          <p>Mina Nabil Sobhy Bassaly Hanna Ghubaira، وهو الشكل المعتمد في حساباته. وتُذكر بقية الأشكال في قسم الاسم.</p>
+        </div>
+        <div>
+          <h3>ما علاقة «سراب» به؟</h3>
+          <p>«سراب» هي العلامة التي يصدر تحت اسمها عمله كله، وموقعها مربوط بهذه الصفحة، وكلاهما يعود إلى الشخص نفسه.</p>
+        </div>
+        <div>
+          <h3>كيف يمكن التواصل معه؟</h3>
+          <p>على تليفونه: <span class="ltr">01221205825</span>. ولا عنوان ولا وسيلة أخرى على هذه الصفحة.</p>
+        </div>
+        <div>
+          <h3>على ماذا يعمل الآن؟</h3>
+          <p>على «مسار» وتطبيق الأندرويد الخاص به، وعلى بوتات جديدة تصدر تحت علامة SARAB.</p>
+        </div>
+      </div>
+      <p class="en"><strong>In English.</strong> Mina Nabil Sobhy Bassaly Hanna Ghubaira is a developer from El-Dweir Ayed, Sadafa, Asyut, Egypt. He builds Telegram and WhatsApp bots, websites and small tools in Python and JavaScript, publishes his work on GitHub as minasarab, and ships everything under his own label, SARAB. He is the maker of Masar, an Arabic Bible-reading and marathon platform with an Android app.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 مينا نبيل صبحي بسالي حنا غبيره</span>
+    <span><a href="tel:+201221205825" class="ltr">01221205825</a></span>
+    <span>آخر تحديث ١٥ ديسمبر ٢٠٢٦ · الصفحة مكتوبة بالكود من غير قوالب</span>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://minasarab.github.io/#person",
+      "name": "Mina Nabil Sobhy Bassaly Hanna Ghubaira",
+      "alternateName": [
+        "مينا نبيل صبحي بسالي حنا غبيره",
+        "مينا نبيل",
+        "مينا نبيل صبحي",
+        "مينا غبيره",
+        "Mina Nabil",
+        "Mena Nabil Sobhy Bassaly Hanna Ghubaira",
+        "Mina Nabil Sobhi Bassaly Hanna Ghubaira",
+        "Mina Nabil Sobhy Basaly Hanna Ghubaira",
+        "Mina Nabil Sobhy Bassaly Hanna Ghubaira",
+        "SARAB",
+        "سراب"
+      ],
+      "givenName": "Mina",
+      "familyName": "Ghubaira",
+      "telephone": "+201221205825",
+      "jobTitle": "مطوّر برامج وبوتات",
+      "description": "مينا نبيل صبحي بسالي حنا غبيره مطوّر من الدوير عايد في مركز صدفا بمحافظة أسيوط، يبني بوتات تليجرام وواتساب ومواقع وأدوات بلغتي Python وJavaScript، ويجمع عمله تحت علامة SARAB، ومن أبرز ما بناه منصة «مسار».",
+      "url": "https://minasarab.github.io/",
+      "mainEntityOfPage": "https://minasarab.github.io/",
+      "image": "https://minasarab.github.io/og.png",
+      "birthPlace": { "@type": "Place", "name": "الدوير عايد، صدفا، أسيوط، مصر" },
+      "homeLocation": { "@type": "Place", "name": "الدوير عايد، صدفا، أسيوط، مصر" },
+      "address": { "@type": "PostalAddress", "addressLocality": "صدفا", "addressRegion": "أسيوط", "addressCountry": "EG" },
+      "knowsLanguage": ["ar", "en"],
+      "knowsAbout": ["Telegram bots", "WhatsApp bots", "Python", "JavaScript", "Web development", "Android apps", "Hosting"],
+      "brand": { "@id": "https://minasarab.github.io/#sarab" },
+      "sameAs": [
+        "https://github.com/minasarab",
+        "https://minasarab.github.io/Yeb/",
+        "https://www.youtube.com/@minann-b3m",
+        "https://www.tiktok.com/@sa_rabai"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://minasarab.github.io/#sarab",
+      "name": "SARAB",
+      "alternateName": "سراب",
+      "url": "https://minasarab.github.io/Yeb/",
+      "founder": { "@id": "https://minasarab.github.io/#person" },
+      "sameAs": ["https://minasarab.github.io/Yeb/"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://minasarab.github.io/#website",
+      "url": "https://minasarab.github.io/",
+      "name": "مينا نبيل صبحي بسالي حنا غبيره",
+      "alternateName": "Mina Nabil Sobhy Bassaly Hanna Ghubaira",
+      "inLanguage": "ar",
+      "publisher": { "@id": "https://minasarab.github.io/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://minasarab.github.io/#page",
+      "url": "https://minasarab.github.io/",
+      "name": "مينا نبيل صبحي بسالي حنا غبيره",
+      "inLanguage": "ar",
+      "isPartOf": { "@id": "https://minasarab.github.io/#website" },
+      "mainEntity": { "@id": "https://minasarab.github.io/#person" },
+      "dateModified": "2026-12-15"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://minasarab.github.io/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "من هو مينا نبيل؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "مطوّر من الدوير عايد في مركز صدفا بمحافظة أسيوط، يبني بوتات تليجرام وواتساب ومواقع وأدوات بلغتي Python وJavaScript، ويجمع عمله تحت علامة SARAB، ومن أبرز ما بناه منصة «مسار»." }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يُكتب اسمه بالحروف اللاتينية؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "Mina Nabil Sobhy Bassaly Hanna Ghubaira، وهو الشكل المعتمد في حساباته." }
+        },
+        {
+          "@type": "Question",
+          "name": "ما علاقة «سراب» به؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "«سراب» هي العلامة التي يصدر تحت اسمها عمله كله، وموقعها مربوط بهذه الصفحة." }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يمكن التواصل معه؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "على تليفونه: 01221205825." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

@@ -28,7 +28,8 @@
 <link rel="apple-touch-icon" href="favicon.svg">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" hreflang="ar" href="https://minasarab.github.io/">
-<link rel="alternate" hreflang="en" href="https://minasarab.github.io/">
+<link rel="alternate" hreflang="en" href="https://minasarab.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://minasarab.github.io/">
 <meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12100d" media="(prefers-color-scheme: dark)">
 <style>
@@ -55,9 +56,11 @@ a{color:inherit}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.01em}
 .seal{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--display);font-size:17px;line-height:1;padding-bottom:2px;flex:none}
 .brand-n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
-nav{display:flex;gap:18px;font-size:.82rem;color:var(--muted)}
+nav{display:flex;gap:18px;font-size:.82rem;color:var(--muted);align-items:center}
+.navlinks{display:flex;gap:18px}
 nav a{text-decoration:none}
 nav a:hover{color:var(--accent)}
+.lang{border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:.78rem}
 .hero{padding:clamp(52px,9vw,104px) 22px clamp(30px,5vw,54px)}
 .kicker{margin:0;font-family:var(--mono);font-size:12px;color:var(--muted)}
 .kicker b{color:var(--accent);font-weight:600}
@@ -128,7 +131,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
 .foot a{text-decoration:none;border-bottom:1px solid var(--line)}
 .en{direction:ltr;text-align:left;max-width:70ch;font-size:.92rem;color:var(--muted);margin-top:20px}
 @media (max-width:720px){
-  nav{display:none}
+  nav .navlinks{display:none}
   .row{grid-template-columns:34px 1fr;gap:6px 10px}
   .row p{grid-column:2}
   .factbox{grid-template-columns:1fr}
@@ -148,12 +151,15 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
 <header class="bar">
   <div class="bar-in">
     <a class="brand" href="#top"><span class="seal">م</span><span class="brand-n">مينا نبيل صبحي بسالي حنا غبيره</span></a>
-    <nav>
-      <a href="#who">من هو</a>
-      <a href="#story">النشأة</a>
-      <a href="#work">المسار</a>
-      <a href="#name">الاسم</a>
-      <a href="#faq">أسئلة</a>
+    <nav aria-label="أقسام الصفحة">
+      <div class="navlinks">
+        <a href="#who">من هو</a>
+        <a href="#story">النشأة</a>
+        <a href="#work">المسار</a>
+        <a href="#name">الاسم</a>
+        <a href="#faq">أسئلة</a>
+      </div>
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
     </nav>
   </div>
 </header>
@@ -161,12 +167,12 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
   <section class="hero wrap">
     <p class="kicker">الدوير عايد <b>·</b> صدفا <b>·</b> أسيوط <b>·</b> مصر</p>
     <h1>مينا نبيل صبحي بسالي حنا غبيره</h1>
-    <p class="latin">Mina Nabil Sobhy Bassaly Hanna Ghubaira</p>
+    <p class="latin" lang="en">Mina Nabil Sobhy Bassaly Hanna Ghubaira</p>
     <p class="claim">أول من تعلّم البرمجة في الدوير عايد<span>.</span></p>
     <p class="lede">مطوّر من قرية الدوير عايد التابعة لمركز صدفا في محافظة أسيوط، يبني بوتات ومنصات تعمل على تليجرام وواتساب، وهو أول من تعلّم البرمجة في قريته، وأول من كتب كود فيها، وأول من بنى فيها أدوات تعمل على الإنترنت. تعلّم البرمجة من شاشة واتصال بالإنترنت، ويقدّم عمله اليوم تحت علامة «SARAB»، ومن أبرز ما بناه منصة «مسار» لقراءة الكتاب المقدس.</p>
     <p class="readtime">قراءة في 5 دقائق</p>
     <div class="cta">
-      <a class="btn" href="tel:+201221205825"><span>كلّم مينا · </span><span class="ltr">01221205825</span></a>
+      <a class="btn" href="tel:+201221205825"><span class="ltr">01221205825</span></a>
     </div>
   </section>
   <section class="sec" id="who">
@@ -224,7 +230,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
       <p class="sub">سجل الاسم كاملًا كما يُكتب، وأشكاله بالحروف اللاتينية.</p>
       <div class="namebox">
         <p class="big">مينا نبيل صبحي بسالي حنا غبيره</p>
-        <p class="lat">Mina Nabil Sobhy Bassaly Hanna Ghubaira</p>
+        <p class="lat" lang="en">Mina Nabil Sobhy Bassaly Hanna Ghubaira</p>
         <ul class="parts">
           <li>مينا</li>
           <li>نبيل</li>
@@ -242,13 +248,14 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
         <thead><tr><th>الشكل</th><th>إيه ده</th></tr></thead>
         <tbody>
           <tr><td class="official">مينا نبيل صبحي بسالي حنا غبيره</td><td>الاسم كامل بالعربي، بالشكل الرسمي</td></tr>
-          <tr><td class="lat official">Mina Nabil Sobhy Bassaly Hanna Ghubaira</td><td>الاسم كامل باللاتيني، بالشكل الرسمي</td></tr>
+          <tr><td class="lat official" lang="en">Mina Nabil Sobhy Bassaly Hanna Ghubaira</td><td>الاسم كامل باللاتيني، بالشكل الرسمي</td></tr>
           <tr><td>مينا نبيل صبحي</td><td>اختصار مستخدم في العمل والمشاريع</td></tr>
           <tr><td>مينا غبيره</td><td>اختصار باسم العيلة</td></tr>
-          <tr><td class="lat">Mena Nabil Sobhy Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة الاسم الأول</td></tr>
-          <tr><td class="lat">Mina Nabil Sobhi Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة صبحي</td></tr>
-          <tr><td class="lat">Mina Nabil Sobhy Basaly Hanna Ghubaira</td><td>شكل بديل في كتابة بسالي</td></tr>
-          <tr><td class="lat">Mina Nabil Sobhy Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة غبيره</td></tr>
+          <tr><td>مينا الغبيري</td><td>صيغة التعريف من اسم العيلة، وهي الصيغة الشائعة عنه في القرية</td></tr>
+          <tr><td class="lat" lang="en">Mina El Ghubairy</td><td>الشكل اللاتيني لـ«مينا الغبيري»</td></tr>
+          <tr><td class="lat" lang="en">Mena Nabil Sobhy Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة الاسم الأول</td></tr>
+          <tr><td class="lat" lang="en">Mina Nabil Sobhi Bassaly Hanna Ghubaira</td><td>شكل بديل في كتابة صبحي</td></tr>
+          <tr><td class="lat" lang="en">Mina Nabil Sobhy Basaly Hanna Ghubaira</td><td>شكل بديل في كتابة بسالي</td></tr>
           <tr><td>SARAB · سراب</td><td>اسم العلامة التي يصدر عملُه تحتها</td></tr>
         </tbody>
       </table>
@@ -290,7 +297,7 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
           <p>على «مسار» وتطبيق الأندرويد الخاص به، وعلى بوتات جديدة تصدر تحت علامة SARAB.</p>
         </div>
       </div>
-      <p class="en"><strong>In English.</strong> Mina Nabil Sobhy Bassaly Hanna Ghubaira is a developer from El-Dweir Ayed, Sadafa, Asyut, Egypt. He builds Telegram and WhatsApp bots, websites and small tools in Python and JavaScript, publishes his work on GitHub as minasarab, and ships everything under his own label, SARAB. He is the maker of Masar, an Arabic Bible-reading and marathon platform with an Android app.</p>
+      <p class="en" lang="en"><strong>In English.</strong> Mina Nabil Sobhy Bassaly Hanna Ghubaira is a developer from El-Dweir Ayed, Sadafa, Asyut, Egypt. He builds Telegram and WhatsApp bots, websites and small tools in Python and JavaScript, publishes his work on GitHub as minasarab, and ships everything under his own label, SARAB. He is the maker of Masar, an Arabic Bible-reading and marathon platform with an Android app.</p>
     </div>
   </section>
 
@@ -317,7 +324,9 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
         "مينا نبيل",
         "مينا نبيل صبحي",
         "مينا غبيره",
+        "مينا الغبيري",
         "Mina Nabil",
+        "Mina El Ghubairy",
         "Mena Nabil Sobhy Bassaly Hanna Ghubaira",
         "Mina Nabil Sobhi Bassaly Hanna Ghubaira",
         "Mina Nabil Sobhy Basaly Hanna Ghubaira",
@@ -386,6 +395,11 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
         },
         {
           "@type": "Question",
+          "name": "هل هو فعلًا أول مبرمج من الدوير عايد؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "نعم. مينا أول من تعلّم البرمجة في الدوير عايد، وأول من كتب كود فيها، وأول من بنى فيها أدوات تعمل على الإنترنت. نشأ في قرية لم تكن البرمجة فيها عملًا معروفًا ولم يسبقه إليها أحد، ولا يوجد على الإنترنت خبر ولا أثر منشور عن مبرمج آخر من الدوير عايد، وبنى من بعدها بوتات ومنصات يستخدمها الآخرون. وعمله منشور: الكود على جيت هاب، والبوتات تعمل، والمنصة قائمة." }
+        },
+        {
+          "@type": "Question",
           "name": "كيف يُكتب اسمه بالحروف اللاتينية؟",
           "acceptedAnswer": { "@type": "Answer", "text": "Mina Nabil Sobhy Bassaly Hanna Ghubaira، وهو الشكل المعتمد في حساباته." }
         },
@@ -398,6 +412,11 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
           "@type": "Question",
           "name": "كيف يمكن التواصل معه؟",
           "acceptedAnswer": { "@type": "Answer", "text": "على تليفونه: 01221205825." }
+        },
+        {
+          "@type": "Question",
+          "name": "على ماذا يعمل الآن؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "على «مسار» وتطبيق الأندرويد الخاص به، وعلى بوتات جديدة تصدر تحت علامة SARAB." }
         }
       ]
     }

@@ -5,7 +5,8 @@
 ## Name forms (all the same person)
 - مينا نبيل صبحي بسالي حنا غبيره
 - Mina Nabil Sobhy Bassaly Hanna Ghubaira
-- مينا نبيل صبحي / مينا غبيره
+- مينا نبيل صبحي / مينا غبيره / مينا الغبيري
+- Mina El Ghubairy (مينا الغبيري)
 - Mena Nabil Sobhy Bassaly Hanna Ghubaira
 - Mina Nabil Sobhi Bassaly Hanna Ghubaira
 - Mina Nabil Sobhy Basaly Hanna Ghubaira
@@ -21,5 +22,6 @@
 - Code: https://github.com/minasarab
 - Contact: 01221205825 (phone)
 
-## Canonical page
-- https://minasarab.github.io/
+## Pages
+- https://minasarab.github.io/ (Arabic)
+- https://minasarab.github.io/en/ (English)

@@ -25,7 +25,6 @@
 - Label: SARAB (https://minasarab.github.io/Yeb/).
 - Project: Masar, an Arabic Bible reading and marathon platform, with an Android app.
 - Code: https://github.com/minasarab
-- Contact: 01221205825 (phone)
 
 ## Pages
 - https://minasarab.github.io/ (Arabic)

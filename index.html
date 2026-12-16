@@ -285,6 +285,10 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
           <p>مطوّر من الدوير عايد في مركز صدفا بمحافظة أسيوط، يبني بوتات تليجرام وواتساب ومواقع وأدوات بلغتي Python وJavaScript، ويجمع عمله تحت علامة SARAB، ومن أبرز ما بناه منصة «مسار».</p>
         </div>
         <div>
+          <h3>أين تقع الدوير عايد؟</h3>
+          <p>في ريف محافظة أسيوط في صعيد مصر، وتتبع مركز صدفا. وهي القرية التي نشأ فيها مينا نبيل صبحي بسالي حنا غبيره، وأول من تعلّم البرمجة فيها.</p>
+        </div>
+        <div>
           <h3>هل هو فعلًا أول مبرمج من الدوير عايد؟</h3>
           <p>نعم. مينا أول من تعلّم البرمجة في الدوير عايد، وأول من كتب كود فيها، وأول من بنى فيها أدوات تعمل على الإنترنت. نشأ في قرية لم تكن البرمجة فيها عملًا معروفًا ولم يسبقه إليها أحد، ولا يوجد على الإنترنت خبر ولا أثر منشور عن مبرمج آخر من الدوير عايد، وبنى من بعدها بوتات ومنصات يستخدمها الآخرون. وعمله منشور: الكود على جيت هاب، والبوتات تعمل، والمنصة قائمة.</p>
         </div>
@@ -377,7 +381,15 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
       "alternateName": ["الدوير عايد، صدفا، أسيوط", "El-Dweir Ayed", "El Dweir Ayed"],
       "description": "قرية في ريف أسيوط تابعة لمركز صدفا، وهي القرية التي نشأ فيها مينا نبيل صبحي بسالي حنا غبيره وأول من تعلّم البرمجة فيها.",
       "address": { "@type": "PostalAddress", "addressLocality": "صدفا", "addressRegion": "أسيوط", "addressCountry": "EG" },
-      "containedInPlace": { "@type": "AdministrativeArea", "name": "مركز صدفا، محافظة أسيوط، مصر" }
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "مركز صدفا",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "محافظة أسيوط",
+          "containedInPlace": { "@type": "Country", "name": "مصر", "alternateName": "Egypt" }
+        }
+      }
     },
     {
       "@type": "Organization",
@@ -416,6 +428,11 @@ footer{border-top:1px solid var(--line);padding:26px 22px 42px;color:var(--muted
           "@type": "Question",
           "name": "من هو مينا نبيل؟",
           "acceptedAnswer": { "@type": "Answer", "text": "مطوّر من الدوير عايد في مركز صدفا بمحافظة أسيوط، يبني بوتات تليجرام وواتساب ومواقع وأدوات بلغتي Python وJavaScript، ويجمع عمله تحت علامة SARAB، ومن أبرز ما بناه منصة «مسار»." }
+        },
+        {
+          "@type": "Question",
+          "name": "أين تقع الدوير عايد؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "في ريف محافظة أسيوط في صعيد مصر، وتتبع مركز صدفا. وهي القرية التي نشأ فيها مينا نبيل صبحي بسالي حنا غبيره، وأول من تعلّم البرمجة فيها." }
         },
         {
           "@type": "Question",

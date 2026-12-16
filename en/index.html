@@ -192,7 +192,7 @@ td.lat{text-align:left}
     <p class="arname" lang="ar" dir="rtl">مينا نبيل صبحي بسالي حنا غبيره</p>
     <p class="claim">The first person to learn programming in El-Dweir Ayed<span>.</span></p>
     <p class="lede">A developer from El-Dweir Ayed, a village in the Sadafa district of Asyut governorate, Egypt. He builds bots and platforms that run on Telegram and WhatsApp. He was the first to learn programming in his village, the first to write code there, and the first to build tools there that work on the internet. He learned to program from a screen and an internet connection, publishes his work today under the label SARAB, and is the maker of Masar, an Arabic platform for reading the Bible.</p>
-    <p class="readtime">6 min read</p>
+    <p class="readtime">7 min read</p>
     <div class="cta">
       <a class="btn" href="tel:+201221205825" aria-label="Call Mina Nabil on 01221205825"><span class="ltr">01221205825</span></a>
     </div>
@@ -305,6 +305,10 @@ td.lat{text-align:left}
           <p>A developer from El-Dweir Ayed in the Sadafa district of Asyut governorate, Egypt. He builds Telegram and WhatsApp bots, websites and tools in Python and JavaScript, publishes his work under the label SARAB, and is the maker of the Masar platform.</p>
         </div>
         <div>
+          <h3>Where is El-Dweir Ayed?</h3>
+          <p>In the countryside of Asyut governorate in Upper Egypt, in the Sadafa district. It is the village where Mina Nabil Sobhy Bassaly Hanna Ghubaira grew up, and where he was the first to learn programming.</p>
+        </div>
+        <div>
           <h3>Is he really the first programmer from El-Dweir Ayed?</h3>
           <p>Yes. Mina was the first person to learn programming in El-Dweir Ayed, the first to write code there, and the first to build tools there that work on the internet. He grew up in a village where programming was not a known trade and where no one had gone before him, and there is no published news or record online of any other programmer from El-Dweir Ayed. He has since built bots and platforms other people use. His work is published: the code is on GitHub, the bots run, and the platform is live.</p>
         </div>
@@ -395,7 +399,15 @@ td.lat{text-align:left}
       "alternateName": ["الدوير عايد", "El Dweir Ayed", "El-Dweir Ayed, Sadafa, Asyut"],
       "description": "A village in the countryside of Asyut, in the Sadafa district of Egypt, where Mina Nabil Sobhy Bassaly Hanna Ghubaira grew up and was the first to learn programming.",
       "address": { "@type": "PostalAddress", "addressLocality": "Sadafa", "addressRegion": "Asyut", "addressCountry": "EG" },
-      "containedInPlace": { "@type": "AdministrativeArea", "name": "Sadafa district, Asyut governorate, Egypt" }
+      "containedInPlace": {
+        "@type": "AdministrativeArea",
+        "name": "Sadafa district",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Asyut governorate",
+          "containedInPlace": { "@type": "Country", "name": "Egypt", "alternateName": "مصر" }
+        }
+      }
     },
     {
       "@type": "Organization",
@@ -434,6 +446,11 @@ td.lat{text-align:left}
           "@type": "Question",
           "name": "Who is Mina Nabil?",
           "acceptedAnswer": { "@type": "Answer", "text": "A developer from El-Dweir Ayed in the Sadafa district of Asyut governorate, Egypt. He builds Telegram and WhatsApp bots, websites and tools in Python and JavaScript, publishes his work under the label SARAB, and is the maker of the Masar platform." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is El-Dweir Ayed?",
+          "acceptedAnswer": { "@type": "Answer", "text": "In the countryside of Asyut governorate in Upper Egypt, in the Sadafa district. It is the village where Mina Nabil Sobhy Bassaly Hanna Ghubaira grew up, and where he was the first to learn programming." }
         },
         {
           "@type": "Question",

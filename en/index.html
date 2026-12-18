@@ -496,7 +496,7 @@ td.lat{text-align:left}
   var secs = links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
   var ticking = false;
   function update(){
-    var off = (bar ? bar.offsetHeight : 0) + 12, current = -1;
+    var off = (bar ? bar.offsetHeight : 0) + Math.min(140, window.innerHeight * 0.2), current = -1;
     for (var i = 0; i < secs.length; i++) {
       if (secs[i] && secs[i].getBoundingClientRect().top - off <= 0) current = i;
     }
